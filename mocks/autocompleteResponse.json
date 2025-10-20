@@ -1,0 +1,20 @@
+{
+  "cities": [
+    {
+      "name": "London, UK",
+      "id": "london_uk"
+    },
+    {
+      "name": "Los Angeles, USA",
+      "id": "los_angeles_usa"
+    },
+    {
+      "name": "Lombok, Indonesia",
+      "id": "lombok_indonesia"
+    },
+    {
+      "name": "Paris, France",
+      "id": "paris_france"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "london_uk": {
+    "daily": {
+      "time": [
+        "2025-10-20",
+        "2025-10-21",
+        "2025-10-22",
+        "2025-10-23",
+        "2025-10-24",
+        "2025-10-25",
+        "2025-10-26"
+      ],
+      "temperature_2m_max": [22, 20, 19, 18, 17, 16, 15],
+      "temperature_2m_min": [15, 14, 13, 12, 11, 10, 9],
+      "precipitation_probability_max": [0, 20, 30, 10, 0, 5, 15],
+      "windspeed_10m_max": [5, 8, 12, 15, 10, 7, 6],
+      "snow_depth_max": [0, 0, 0, 0, 0, 0, 0]
+    },
+    "activities": [
+      {
+        "name": "Skiing",
+        "rank": 1,
+        "reasoning": "No snow available"
+      },
+      {
+        "name": "Surfing",
+        "rank": 4,
+        "reasoning": "Moderate wind conditions"
+      },
+      {
+        "name": "Outdoor Sightseeing",
+        "rank": 9,
+        "reasoning": "Clear skies and 22°C"
+      },
+      {
+        "name": "Indoor Sightseeing",
+        "rank": 3,
+        "reasoning": "Perfect weather for outdoor activities"
+      }
+    ]
+  }
+}

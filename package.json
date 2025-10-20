@@ -1,0 +1,23 @@
+{
+  "name": "playwright-bdd-framework",
+  "version": "1.0.0",
+  "description": "Playwright BDD Framework for Activity Ranking API Testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --require cucumber.js --require bdd/steps/**/*.js --require bdd/support/**/*.js",
+    "test:debug": "npm test -- --tags @debug"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^9.5.1",
+    "@playwright/test": "^1.39.0",
+    "playwright": "^1.39.0"
+  }
+}
